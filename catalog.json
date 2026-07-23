@@ -1,0 +1,229 @@
+{
+ "name": "Built-in modes as Lua",
+ "modules": [
+  {
+   "id": "plasma",
+   "name": "Plasma",
+   "desc": "Animated multi-sine plasma / colour field",
+   "script": "plasma/plasma.lua",
+   "shot": "plasma/plasma.png"
+  },
+  {
+   "id": "rainbow",
+   "name": "Rainbow",
+   "desc": "Diagonal scrolling rainbow",
+   "script": "rainbow/rainbow.lua",
+   "shot": "rainbow/rainbow.png"
+  },
+  {
+   "id": "bouncing-balls",
+   "name": "Bouncing Balls",
+   "desc": "Coloured balls bouncing around the canvas",
+   "script": "bouncing-balls/bouncing-balls.lua",
+   "shot": "bouncing-balls/bouncing-balls.png"
+  },
+  {
+   "id": "starfield",
+   "name": "Starfield",
+   "desc": "Warp starfield rushing out from the centre",
+   "script": "starfield/starfield.lua",
+   "shot": "starfield/starfield.png"
+  },
+  {
+   "id": "fire",
+   "name": "Fire",
+   "desc": "Doom-style rising fire",
+   "script": "fire/fire.lua",
+   "shot": "fire/fire.png"
+  },
+  {
+   "id": "matrix-rain",
+   "name": "Matrix Rain",
+   "desc": "Green digital rain columns",
+   "script": "matrix-rain/matrix-rain.lua",
+   "shot": "matrix-rain/matrix-rain.png"
+  },
+  {
+   "id": "game-of-life",
+   "name": "Game of Life",
+   "desc": "Conway's Life, cells tinted by age",
+   "script": "game-of-life/game-of-life.lua",
+   "shot": "game-of-life/game-of-life.png"
+  },
+  {
+   "id": "julia",
+   "name": "Julia Set",
+   "desc": "Animated Julia fractal, morphing c",
+   "script": "julia/julia.lua",
+   "shot": "julia/julia.png"
+  },
+  {
+   "id": "wireframe-cube",
+   "name": "Wireframe Cube",
+   "desc": "Rotating 3D wireframe cubes",
+   "script": "wireframe-cube/wireframe-cube.lua",
+   "shot": "wireframe-cube/wireframe-cube.png"
+  },
+  {
+   "id": "tunnel",
+   "name": "Tunnel",
+   "desc": "Demoscene checkerboard tunnel",
+   "script": "tunnel/tunnel.lua",
+   "shot": "tunnel/tunnel.png"
+  },
+  {
+   "id": "metaballs",
+   "name": "Metaballs",
+   "desc": "Organic merging and splitting blobs",
+   "script": "metaballs/metaballs.lua",
+   "shot": "metaballs/metaballs.png"
+  },
+  {
+   "id": "water-ripples",
+   "name": "Water Ripples",
+   "desc": "Height-field water with raindrops",
+   "script": "water-ripples/water-ripples.lua",
+   "shot": "water-ripples/water-ripples.png"
+  },
+  {
+   "id": "fireworks",
+   "name": "Fireworks",
+   "desc": "Rockets that burst into fading sparks",
+   "script": "fireworks/fireworks.lua",
+   "shot": "fireworks/fireworks.png"
+  },
+  {
+   "id": "lissajous",
+   "name": "Lissajous",
+   "desc": "Glowing Lissajous curves that morph",
+   "script": "lissajous/lissajous.lua",
+   "shot": "lissajous/lissajous.png"
+  },
+  {
+   "id": "vortex",
+   "name": "Vortex",
+   "desc": "Hypnotic rotating multi-arm spiral",
+   "script": "vortex/vortex.lua",
+   "shot": "vortex/vortex.png"
+  },
+  {
+   "id": "flow-field",
+   "name": "Flow Field",
+   "desc": "Particles streaming along a noise field",
+   "script": "flow-field/flow-field.lua",
+   "shot": "flow-field/flow-field.png"
+  },
+  {
+   "id": "boids",
+   "name": "Boids",
+   "desc": "Flocking swarm: separation, alignment, cohesion",
+   "script": "boids/boids.lua",
+   "shot": "boids/boids.png"
+  },
+  {
+   "id": "langtons-ant",
+   "name": "Langton's Ant",
+   "desc": "Automaton building emergent highways",
+   "script": "langtons-ant/langtons-ant.lua",
+   "shot": "langtons-ant/langtons-ant.png"
+  },
+  {
+   "id": "voronoi",
+   "name": "Voronoi",
+   "desc": "Animated Voronoi cells with glowing edges",
+   "script": "voronoi/voronoi.lua",
+   "shot": "voronoi/voronoi.png"
+  },
+  {
+   "id": "kaleidoscope",
+   "name": "Kaleidoscope",
+   "desc": "6-fold mirrored, folded plasma",
+   "script": "kaleidoscope/kaleidoscope.lua",
+   "shot": "kaleidoscope/kaleidoscope.png"
+  },
+  {
+   "id": "color-wheel",
+   "name": "Color Wheel",
+   "desc": "Rotating angular hue with pulsing rings",
+   "script": "color-wheel/color-wheel.lua",
+   "shot": "color-wheel/color-wheel.png"
+  },
+  {
+   "id": "ant-colony",
+   "name": "Ant Colony",
+   "desc": "Ants forage on pheromone trails, feed the queen",
+   "script": "ant-colony/ant-colony.lua",
+   "shot": "ant-colony/ant-colony.png"
+  },
+  {
+   "id": "reaction-diffusion",
+   "name": "Reaction-Diffusion",
+   "desc": "Gray-Scott Turing patterns",
+   "script": "reaction-diffusion/reaction-diffusion.lua",
+   "shot": "reaction-diffusion/reaction-diffusion.png"
+  },
+  {
+   "id": "forest-fire",
+   "name": "Forest Fire",
+   "desc": "Trees grow, lightning ignites, fronts sweep",
+   "script": "forest-fire/forest-fire.lua",
+   "shot": "forest-fire/forest-fire.png"
+  },
+  {
+   "id": "wa-tor",
+   "name": "Wa-Tor",
+   "desc": "Fish/shark predator-prey population waves",
+   "script": "wa-tor/wa-tor.lua",
+   "shot": "wa-tor/wa-tor.png"
+  },
+  {
+   "id": "dla",
+   "name": "Crystal (DLA)",
+   "desc": "Diffusion-limited aggregation crystal",
+   "script": "dla/dla.lua",
+   "shot": "dla/dla.png"
+  },
+  {
+   "id": "city",
+   "name": "City",
+   "desc": "Top-down city: traffic, blocks, day/night",
+   "script": "city/city.lua",
+   "shot": "city/city.png"
+  },
+  {
+   "id": "blackboard",
+   "name": "Blackboard",
+   "desc": "Chalk doodles on a slowly panning slate",
+   "script": "blackboard/blackboard.lua",
+   "shot": "blackboard/blackboard.png"
+  },
+  {
+   "id": "mine",
+   "name": "Mine",
+   "desc": "Side-view dig: headframe, shaft, miners, ore",
+   "script": "mine/mine.lua",
+   "shot": "mine/mine.png"
+  },
+  {
+   "id": "orbital-colony",
+   "name": "Orbital Colony",
+   "desc": "A modular station spins above a planet",
+   "script": "orbital-colony/orbital-colony.lua",
+   "shot": "orbital-colony/orbital-colony.png"
+  },
+  {
+   "id": "space-explorer",
+   "name": "Space Explorer",
+   "desc": "AI ship roams, mines planets, fights",
+   "script": "space-explorer/space-explorer.lua",
+   "shot": "space-explorer/space-explorer.png"
+  },
+  {
+   "id": "dungeon-scroll",
+   "name": "Dungeon",
+   "desc": "Autonomous roguelike with a scrolling camera",
+   "script": "dungeon-scroll/dungeon-scroll.lua",
+   "shot": "dungeon-scroll/dungeon-scroll.png"
+  }
+ ]
+}
