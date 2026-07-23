@@ -46,6 +46,7 @@ MODS = [
  ("orbital-colony",    "Orbital Colony",     "A modular station spins above a planet", 400),
  ("space-explorer",    "Space Explorer",     "AI ship roams, mines planets, fights", 700),
  ("dungeon-scroll",    "Dungeon",            "Autonomous roguelike with a scrolling camera", 400),
+  ("color-bars",         "Color Bars",         "Scrolling rainbow bars (args: count, speed)", 90),
 ]
 
 def png(path, w, h, rgb):

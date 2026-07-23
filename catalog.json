@@ -224,6 +224,13 @@
    "desc": "Autonomous roguelike with a scrolling camera",
    "script": "dungeon-scroll/dungeon-scroll.lua",
    "shot": "dungeon-scroll/dungeon-scroll.png"
+  },
+  {
+   "id": "color-bars",
+   "name": "Color Bars",
+   "desc": "Scrolling rainbow bars (args: count, speed)",
+   "script": "color-bars/color-bars.lua",
+   "shot": "color-bars/color-bars.png"
   }
  ]
 }
